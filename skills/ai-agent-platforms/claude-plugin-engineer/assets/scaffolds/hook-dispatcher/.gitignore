@@ -1,3 +1,0 @@
-# Python bytecode from running the dispatcher or the test suite
-__pycache__/
-*.pyc

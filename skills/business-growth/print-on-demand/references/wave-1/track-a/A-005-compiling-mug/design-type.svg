@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="3200" height="700" viewBox="0 0 3200 700">
-  <rect width="3200" height="700" fill="#ffffff"/>
-  <text x="1600" y="280" text-anchor="middle" font-family="ui-monospace, Menlo, monospace"
-        font-size="120" font-weight="700" fill="#1A1A2E">Compiling… please wait</text>
-  <rect x="600" y="400" width="2000" height="48" rx="24" fill="#E8E8E8"/>
-  <rect x="600" y="400" width="1200" height="48" rx="24" fill="#00D4FF"/>
-</svg>

@@ -1,4 +1,0 @@
-{
-  "name": "hook-dispatcher-example",
-  "description": "Example all-hooks dispatcher: one stdlib-only Python entry point routes every Claude Code hook event to handlers/<EventName>.py overrides. See README.md; the events live in hooks/hooks.json, which is loaded automatically."
-}

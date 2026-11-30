@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="3600" height="800" viewBox="0 0 3600 800">
-  <rect width="3600" height="800" fill="#ffffff"/>
-  <text x="1800" y="480" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif"
-        font-size="180" font-weight="800" fill="#1A1A2E">Works on my machine</text>
-</svg>
